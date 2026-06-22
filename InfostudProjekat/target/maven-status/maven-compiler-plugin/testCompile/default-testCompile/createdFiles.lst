@@ -1,0 +1,4 @@
+base\BaseTest.class
+tests\PretragaPoslaTest.class
+tests\VerifikacijaListeOglasaTest.class
+tests\PretragaNepostojecegTest.class

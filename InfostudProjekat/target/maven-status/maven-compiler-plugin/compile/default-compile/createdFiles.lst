@@ -1,0 +1,10 @@
+pages\DetailPage.class
+pages\BasePage.class
+utils\TestReportExtension.class
+pages\ResultsPage.class
+utils\ReportManager.class
+utils\DriverFactory.class
+pages\HomePage.class
+utils\ScreenshotUtil.class
+constants\Constants.class
+locators\Locators.class
